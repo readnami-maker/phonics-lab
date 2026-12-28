@@ -364,7 +364,8 @@
   }
 
   function saySounds(w) {
-    return IPA[w[0]] + " " + IPA[w[1]] + " " + IPA[w[2]];
+    const s = typeof w === "string" ? w : w.w;
+    return IPA[s[0]] + " " + IPA[s[1]] + " " + IPA[s[2]];
   }
 
   function renderQuestion() {
