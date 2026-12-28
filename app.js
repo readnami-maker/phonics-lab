@@ -385,8 +385,8 @@
         '<p class="g-instruction">Listen, then pick the picture.<small>Tap the speaker as many times as you need.</small></p>' +
         '<button type="button" class="speaker-btn" id="speakerBtn"><span class="spk-ico" aria-hidden="true">🔊</span> Hear the word</button>' +
         '<div class="choices" role="group" aria-label="Choose the matching picture">' +
-        options.map((o) =>
-          '<button type="button" class="choice-pic" data-word="' + esc(o.w) + '" aria-label="Picture option">' +
+        options.map((o, oi) =>
+          '<button type="button" class="choice-pic" data-word="' + esc(o.w) + '" aria-label="Picture option ' + (oi + 1) + '">' +
           '<span class="cp-emoji" aria-hidden="true">' + esc(o.e) + "</span>" +
           '<span class="cp-label" hidden>' + esc(o.w) + "</span></button>"
         ).join("") + "</div>";
