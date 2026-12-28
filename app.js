@@ -546,7 +546,7 @@
           '<span aria-hidden="true">' + esc(b.emoji) + "</span>" +
         "</div>" +
         '<div class="pick-body">' +
-          '<div class="pick-meta"><span class="pick-rating">★ ' + esc(b.rating) + " <span style=\"font-weight:700\">(" + esc(b.reviews) + ")</span></span><span>Ages 4–7</span></div>" +
+          '<div class="pick-meta"><span class="pick-rating">★ ' + esc(b.rating) + " <span style=\"font-weight:700\">(" + esc(b.reviews) + ")</span></span><span>" + esc(b.ages || "Ages 4–7") + "</span></div>" +
           '<h3 class="pick-title">' + esc(b.title) + "</h3>" +
           '<p class="pick-author">' + esc(b.author) + " · " + esc(b.subtitle) + "</p>" +
           '<p class="pick-desc">' + esc(b.desc) + "</p>" +
