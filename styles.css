@@ -26,6 +26,7 @@
   --accent-soft-2:#FFE3DF;
 }
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{
   margin:0;
@@ -268,6 +269,7 @@ p{margin:0}
 .wc-tip{text-align:center;color:var(--muted);font-size:14.5px;margin-top:14px;min-height:22px}
 .wc-tip em{font-style:normal;font-weight:800;color:var(--accent-deep)}
 .word-strip{
+  position:relative;
   display:flex;gap:8px;margin-top:16px;padding:4px 2px 8px;overflow-x:auto;
   scrollbar-width:thin;-webkit-overflow-scrolling:touch;
 }

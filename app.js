@@ -171,8 +171,10 @@
       chip.setAttribute("aria-selected", on ? "true" : "false");
       const w = wordsOf(state.vowel)[parseInt(chip.dataset.i, 10)];
       chip.classList.toggle("done", mastered.has(w.w));
-      if (on && chip.scrollIntoView) {
-        try { chip.scrollIntoView({ block: "nearest", inline: "nearest", behavior: reduceMotion ? "auto" : "smooth" }); } catch (e) {}
+      if (on) {
+        // Scroll only the strip horizontally — never jump the page.
+        const left = chip.offsetLeft - 12;
+        try { stripEl.scrollTo({ left: Math.max(0, left), behavior: reduceMotion ? "auto" : "smooth" }); } catch (e) { stripEl.scrollLeft = Math.max(0, left); }
       }
     });
   }
